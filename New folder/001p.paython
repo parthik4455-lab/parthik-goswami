@@ -1,0 +1,57 @@
+#6 A student of claculata total,percentage and grade
+marks = [85, 92, 78, 88, 90]   
+total = sum(marks)
+percentage = (total / 500) * 100
+
+if percentage >= 90:
+    grade = "A+"
+elif percentage >= 80:
+    grade = "A"
+elif percentage >= 70:
+    grade = "B"
+elif percentage >= 60:
+    grade = "C"
+elif percentage >= 50:
+    grade = "D"
+else:
+    grade = "F"
+
+print("Total Marks:", total)
+print("Percentage:", round(percentage, 2), "%")
+print("Grade:", grade)
+
+#3Check Positive/Negative/Zero & Even/Odd
+
+num = int(input("Enter an integer: "))
+
+# Check sign
+if num > 0:
+    print(num, "is Positive")
+elif num < 0:
+    print(num, "is Negative")
+else:
+    print("The number is Zero")
+
+# Check parity
+if num % 2 == 0:
+    print(num, "is Even")
+else:
+    print(num, "is Odd")
+
+#4Add Two Numbers & Find Square Using Functions
+
+def add_numbers(a, b):
+    return a + b
+
+def find_square(n):
+    return n ** 2
+
+x, y = 8, 12
+print("Sum:", add_numbers(x, y))
+print("Square of", x, ":", find_square(x))
+
+def main():
+    print("Hello, World!")
+
+if __name__ == "__main__":
+    main()

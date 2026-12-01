@@ -1,0 +1,14 @@
+PI = 3.14159  # Constant
+
+name = "Aarav Sharma"
+roll_no = 101
+course = "B.Sc. Computer Science"
+radius = 5.0
+
+area = PI * (radius ** 2)
+
+print("--- Student Details ---")
+print("Name:", name)
+print("Roll No:", roll_no)
+print("Course:", course)
+print("\nArea of circle with radius", radius, "is:", round(area, 2))
